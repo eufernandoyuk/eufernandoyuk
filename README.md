@@ -23,7 +23,7 @@ Mobile & Web Developer based in São Paulo, Brazil, studying at **UFABC**. I bui
 
 ### 🚀 Current Focus
 
-- 📱 Developing a mobile application for structured pet training & behavior using **React Native**, **Expo**, and **Firebase** *(in private development)*.
+- 📱 Developing a mobile application using **React Native**, **Expo**, and **Firebase** *(in private development)*.
 - 🤖 Building lightweight Python automation bots and data pipelines.
 - 📊 Exploring complex network analysis, data visualization, and web platforms.
 
