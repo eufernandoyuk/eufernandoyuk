@@ -1,4 +1,4 @@
-### Hi, I'm Fernando Yukio 👋
+### Hi, I'm Fernando Chikuji 👋
 
 Mobile & Web Developer based in São Paulo, Brazil, studying at **UFABC**. I build cross-platform mobile applications, automation scripts, and data-driven web tools with a focus on clean interfaces and practical solutions.
 
